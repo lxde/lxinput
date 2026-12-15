@@ -80,28 +80,24 @@ msgid "Interval between each key repeat"
 msgstr "Intervall mellan upprening av tangenter"
 
 #: ../data/lxinput.ui.h:14
-#, fuzzy
 #| msgid "Long"
 msgctxt "interval"
 msgid "Long"
 msgstr "Lång"
 
 #: ../data/lxinput.ui.h:15
-#, fuzzy
 #| msgid "Short"
 msgctxt "interval"
 msgid "Short"
 msgstr "Kort"
 
 #: ../data/lxinput.ui.h:16
-#, fuzzy
 #| msgid "Long"
 msgctxt "delay"
 msgid "Long"
 msgstr "Lång"
 
 #: ../data/lxinput.ui.h:17
-#, fuzzy
 #| msgid "Short"
 msgctxt "delay"
 msgid "Short"
