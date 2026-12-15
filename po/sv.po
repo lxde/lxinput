@@ -77,7 +77,7 @@ msgstr "Tid innan upprepning:"
 
 #: ../data/lxinput.ui.h:13
 msgid "Interval between each key repeat"
-msgstr "Intervall mellan upprening av tangenter"
+msgstr "Intervall mellan upprepningar av tangenttryckningar"
 
 #: ../data/lxinput.ui.h:14
 #| msgid "Long"
